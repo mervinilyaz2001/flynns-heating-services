@@ -61,7 +61,7 @@ Everything John might change is in `js/config.js`: phone numbers, WhatsApp, hour
 
 ## Before launch
 
-See the checklist in [`TODO.md`](TODO.md). In short: confirm the details with John, set `previewMode` and `conceptBanner` to `false`, remove the `noindex` lines, and make the share image URL absolute once the site has its address.
+See the checklist in [`TODO.md`](TODO.md). In short: confirm the details with John, set `previewMode` to `false` (the concept banner is already off), remove the `noindex` lines, and make the share image URL absolute once the site has its address.
 
 ## Single-file preview
 

@@ -21,10 +21,14 @@ const swap = (from, to) => {
   if (!html.includes(from)) throw new Error("Not found in index.html: " + from);
   html = html.replace(from, () => to);
 };
+const swapRe = (re, to) => {
+  if (!re.test(html)) throw new Error("Not found in index.html: " + re);
+  html = html.replace(re, () => to);
+};
 html = html.replace(/<link rel="preload"[^>]+>\n/g, "");
 swap('<link rel="stylesheet" href="css/styles.css?v=1">', `<style>\n${css}\n</style>`);
-swap('<script src="js/config.js?v=1"></script>', `<script>\n${read("js/config.js")}\n</script>`);
-swap('<script src="js/main.js?v=1"></script>', `<script>\n${read("js/main.js")}\n</script>`);
+swapRe(/<script src="js\/config\.js\?v=\d+"><\/script>/, `<script>\n${read("js/config.js")}\n</script>`);
+swapRe(/<script src="js\/main\.js\?v=\d+"><\/script>/, `<script>\n${read("js/main.js")}\n</script>`);
 swap('<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">', `<link rel="icon" href="data:image/svg+xml;base64,${b64("assets/favicon.svg")}" type="image/svg+xml">`);
 if (process.env.PRIVACY_URL) html = html.replace(/href="privacy\.html"/g, `href="${process.env.PRIVACY_URL}"`);
 else console.warn("Note: PRIVACY_URL not set, so the privacy link stays relative (privacy.html).");

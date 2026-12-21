@@ -2127,11 +2127,12 @@ window.SITE = {
   owner: "John Flynn",
   firstName: "John",
 
-  /* Concept preview: shows the "not live yet" bar, and the fault report
-     shows the message it would send instead of opening WhatsApp or text.
-     Set both to false at launch. */
+  /* previewMode: the fault report shows the message John would get instead
+     of opening WhatsApp or text, so nothing reaches his phone while the site
+     is being shown around. Set it to false at launch.
+     conceptBanner: the "concept website" bar across the top. Off. */
   previewMode: true,
-  conceptBanner: true,
+  conceptBanner: false,
 
   /* ---- Contact ---------------------------------------------------------------
      The mobile is on his Google listing, Houzz and several directories.
@@ -2996,10 +2997,10 @@ window.SITE = {
     $("[data-rmsg]", dlg).textContent = msg;
     var label = $("[data-rdone-label]", dlg), note = $("[data-rdone-note]", dlg);
     if (S.previewMode) {
-      label.textContent = "Concept preview: this is the message John would get";
+      label.textContent = "Here's the message John gets";
       note.textContent = channel === "wa"
-        ? "On the live site, WhatsApp opens with this message ready to send, and you add a photo of the boiler before sending."
-        : channel === "sms" ? "On the live site, your phone's messages app opens with this ready to send." : "On the live site, this is emailed to John.";
+        ? "Customers send this from their own WhatsApp, with a photo of the boiler added."
+        : channel === "sms" ? "Customers send this as a text from their own phone." : "This is emailed to John.";
       go(4); return;
     }
     if (channel === "wa") {

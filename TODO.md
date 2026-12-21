@@ -47,7 +47,7 @@ Everything below is either unconfirmed (it came from directory listings that dis
 ## Launch checklist
 
 1. Fill in everything above in `js/config.js`.
-2. In `js/config.js`, set `previewMode: false` and `conceptBanner: false`.
+2. In `js/config.js`, set `previewMode: false` so the fault report opens WhatsApp and text for real. (`conceptBanner` is already off.)
 3. Remove `<meta name="robots" content="noindex, nofollow">` from `index.html`, and `noindex` from `privacy.html`.
 4. Once the site has its address:
    - add `<link rel="canonical" href="https://…/">` and `<meta property="og:url" content="https://…/">` to `index.html`
