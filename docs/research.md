@@ -42,9 +42,19 @@ The directory pages themselves (Golden Pages, Facebook, Google) couldn't be open
 | Gas work | Listings say "gas" | Shown as a fuel he works on. The Registered Gas Installer badge only appears once his RGI number is added to the config. |
 | Heat pumps | Not listed anywhere | Not offered on the site |
 
+### What's on his van
+
+A photo of John's van (older signwriting) shows:
+
+- "Installation, Maintenance & Servicing", "Underfloor Heating", "Bathroom Alterations" and "Gas Boiler Installation & Services".
+- **"OFTEC, RGII & SEI Registered"**, with the RGI and OFTEC logos. SEI became SEAI in 2012, so the lettering is old, but it's strong evidence he has been registered for gas and oil. The site still waits for current numbers before it shows any badge.
+- A web address ending "...heatingandplumbing.com" and an @eircom.net email, both cut off in the photo. None of the likely domains exist any more (johnflynnheatingandplumbing.com, flynnsheatingandplumbing.com, flynnheatingandplumbing.com and their .ie versions all return no DNS record), so the old site has lapsed.
+- "Castlepark, Ballydangan, Athlone, Co. Roscommon" and the older landline, 090 964 2576.
+- No logo: just lettering and the two certification marks. The new logo in `brand/` was made for him from scratch.
+
 ### What isn't public
 
-- His RGI (Registered Gas Installer) number. Gas work in Ireland must legally be done by an RGI (Energy (Miscellaneous Provisions) Act 2006; CRU). The site doesn't claim it until confirmed.
+- His RGI (Registered Gas Installer) number. Gas work in Ireland must legally be done by an RGI (Energy (Miscellaneous Provisions) Act 2006; CRU). His van says he's registered, but the site doesn't claim it until the current number is confirmed.
 - Whether 087 226 0291 is on WhatsApp.
 - Call-out charges, service prices, payment methods.
 - Whether he does out-of-hours call-outs. Listings say "emergency repairs" but nothing about evenings or weekends, so the site never says 24/7.

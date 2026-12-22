@@ -5,10 +5,12 @@ Everything below is either unconfirmed (it came from directory listings that dis
 ## Questions for John
 
 ### Name and contact
-- [ ] **Which name does he want on the site?** Google has "Flynn's Heating Services", Golden Pages "John Flynn Heating & Plumbing", Facebook "Flynn's heating and plumbing services". The site uses Flynn's Heating Services, with John Flynn Heating & Plumbing as the alternate name in search data.
+- [ ] **Which name does he want on the site?** Google has "Flynn's Heating Services", Golden Pages and his van "John Flynn Heating & Plumbing", Facebook "Flynn's heating and plumbing services". The page title and search data use Flynn's Heating Services, with John Flynn Heating & Plumbing as the alternate name. The new logo reads **Flynn's / Heating & Plumbing**, which fits both. If he'd rather it said "Heating Services", change `DESC` in `brand/source/build_logo.py` and run it again.
+- [ ] **Does he like the logo?** See `brand/flynns-brand-sheet.html`. It's in the site header, footer, favicon and share image already.
+- [ ] **A web address.** His van shows an old "...heatingandplumbing.com" site that no longer exists. The likely names look free (no DNS record), so registering one, such as flynnsheating.ie or flynnsheatingservices.ie (also no DNS record), is cheap. Check availability with a registrar.
 - [ ] **Is 087 226 0291 on WhatsApp?** If not, set `whatsapp: ""` and the WhatsApp buttons disappear. The fault report then goes by text.
-- [ ] **Which landline is current?** (090) 640 6089 is on most listings, (090) 964 2576 on an older one. Or leave it off.
-- [ ] **Email address?** Our.ie lists a Gmail address we couldn't verify. Only needed if he wants it on the site.
+- [ ] **Which landline is current?** (090) 640 6089 is on most listings, (090) 964 2576 on an older one and on his van. Or leave it off.
+- [ ] **Email address?** Our.ie lists a Gmail address we couldn't verify, and the van has an old @eircom.net one. Only needed if he wants it on the site.
 - [ ] **Is the Facebook page still used?** If not, remove the link.
 
 ### Hours and call-outs
@@ -17,8 +19,8 @@ Everything below is either unconfirmed (it came from directory listings that dis
 - [ ] **How quickly does he usually get back to people?** If he's happy to commit to something ("same day", "by the evening"), it's the strongest line the site could have. Nothing is promised until he says so.
 
 ### Credentials
-- [ ] **RGI number** (Registered Gas Installer). Gas work in Ireland must legally be done by an RGI. If he does gas work, this needs to be on the site. It appears in About and the FAQ once added.
-- [ ] **OFTEC registration** for oil?
+- [ ] **RGI number** (Registered Gas Installer). His van says "OFTEC, RGII & SEI Registered", so ask for the current number. Gas work in Ireland must legally be done by an RGI. It appears in About and the FAQ once added.
+- [ ] **OFTEC registration number** for oil. Also on the van; confirm it's current.
 - [ ] **Insurance:** fully insured? Public liability?
 
 ### Prices and payment

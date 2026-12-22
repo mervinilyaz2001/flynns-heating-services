@@ -18,7 +18,8 @@ privacy.html            privacy page
 css/styles.css          all styles (self-hosted fonts, no frameworks)
 js/config.js            THE ONLY FILE TO EDIT: contact details, hours, switches, reviews
 js/main.js              thermal camera, problem checker, house diagram, map, fault report
-assets/                 fonts (with their licences), favicon, social share image
+assets/                 fonts (with their licences), favicons, social share image
+brand/                  the logo: SVG and PNG in every version, the brand sheet, and the script that draws it
 docs/research.md        research, sources, and what each finding changed on the site
 tools/build-preview.js  bundles everything into one file: preview/flynns-heating-preview.html
 tools/og-card.html      source for assets/og-image.jpg (screenshot it at 1200 x 630)
@@ -54,6 +55,14 @@ Three short steps in a pop-up (a bottom sheet on phones):
 3. Name, mobile, where the house is, and an "I'm booking for someone else" switch for a parent or tenant's details
 
 It then opens WhatsApp or text with the message typed out, ready for the visitor to add a photo of the boiler and send. Nothing is stored on the site. In preview mode it shows the message instead of sending it.
+
+## The logo
+
+A flame cut by a wave: heating above the line, plumbing below it, coloured on the same thermal scale as the site. Open `brand/flynns-brand-sheet.html` to see every version, the colours, and how it looks on the van, a business card, Facebook and the site.
+
+- `brand/svg/` outlined SVGs (no fonts needed): main logo for light and dark backgrounds, stacked, mark only, one-colour black and white, app icon
+- `brand/png/` the same as transparent PNGs, plus a 1080 px Facebook/WhatsApp profile picture
+- `brand/source/build_logo.py` redraws the SVGs from the site's fonts (`pip install fonttools brotli uharfbuzz`)
 
 ## Editing
 

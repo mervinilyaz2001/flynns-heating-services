@@ -26,9 +26,11 @@ const swapRe = (re, to) => {
   html = html.replace(re, () => to);
 };
 html = html.replace(/<link rel="preload"[^>]+>\n/g, "");
-swap('<link rel="stylesheet" href="css/styles.css?v=1">', `<style>\n${css}\n</style>`);
+swapRe(/<link rel="stylesheet" href="css\/styles\.css\?v=\d+">/, `<style>\n${css}\n</style>`);
 swapRe(/<script src="js\/config\.js\?v=\d+"><\/script>/, `<script>\n${read("js/config.js")}\n</script>`);
 swapRe(/<script src="js\/main\.js\?v=\d+"><\/script>/, `<script>\n${read("js/main.js")}\n</script>`);
+swap('<link rel="icon" href="assets/favicon.ico" sizes="32x32">\n', "");
+swap('<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">', `<link rel="apple-touch-icon" href="data:image/png;base64,${b64("assets/apple-touch-icon.png")}">`);
 swap('<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">', `<link rel="icon" href="data:image/svg+xml;base64,${b64("assets/favicon.svg")}" type="image/svg+xml">`);
 if (process.env.PRIVACY_URL) html = html.replace(/href="privacy\.html"/g, `href="${process.env.PRIVACY_URL}"`);
 else console.warn("Note: PRIVACY_URL not set, so the privacy link stays relative (privacy.html).");
